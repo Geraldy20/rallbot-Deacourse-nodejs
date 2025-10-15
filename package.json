@@ -1,0 +1,22 @@
+{
+  "name": "rallbot",
+  "version": "1.0.0",
+  "description": "lerning bot telegram",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bot",
+    "rallbot",
+    "telegram",
+    "bot"
+  ],
+  "author": "geral wuisang",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
